@@ -1,0 +1,1 @@
+One day I Was Playing Cat Climbers, I Encountered A Entity His Name Was KLLV He would Play Creepy Music And Kick all The Players He Would Always Come From The Off Limits Area He Would Move All Robotic Like A Gorilla Tag Ghost I Even Got Banned For 1 Hour Because Of KLLV.
